@@ -68,9 +68,6 @@
 найдено статистически различимого изменения зарплат, которое можно было бы
 связать со сменой губернатора**.
 
-Разбор ограничений и план усиления дизайна находятся в
-[`docs/methodology.md`](docs/methodology.md).
-
 ## Мой вклад
 
 Проект выполнялся в команде. Моя часть работы:
@@ -79,34 +76,5 @@
 - выбор спецификаций;
 - оценка регрессионных моделей;
 - интерпретация результатов.
-
-В публичной версии я также привела выводы в соответствие с результатами тестов
-и отделила описательные зависимости от причинных утверждений.
-
-## Структура репозитория
-
-```text
-.
-├── data/
-│   └── README.md
-├── notebooks/
-│   └── 01_wage_analysis.ipynb
-├── src/
-│   └── wage_analysis.py
-├── scripts/
-│   ├── build_reported_figures.py
-│   └── run_analysis.py
-├── tests/
-│   └── test_wage_analysis.py
-├── reports/
-│   └── figures/
-├── docs/
-│   ├── data_dictionary.md
-│   ├── methodology.md
-│   ├── reported_results.md
-│   ├── interview_story.md
-│   └── github_upload.md
-└── requirements.txt
-```
 
 
