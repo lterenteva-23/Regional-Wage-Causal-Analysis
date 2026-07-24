@@ -46,8 +46,6 @@
 
 ![Изменение зарплат по простой DiD-модели](reports/figures/did_reported_index.png)
 
-Подробные числа собраны в
-[`docs/reported_results.md`](docs/reported_results.md).
 
 ## Почему вывод сформулирован осторожно
 
